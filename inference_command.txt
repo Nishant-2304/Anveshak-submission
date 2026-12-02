@@ -1,0 +1,1 @@
+python predict.py --weights anveshak_round1.pt --images <test/images> --tiles <test/tiles.csv> --classes <class_list.csv> --out predictions.csv --batch 1 --tta --tta4 --conf 0.001 --unk-thr 0.35 --known-guard 0.1 --max-rows 1000 --iou 0.6
